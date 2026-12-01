@@ -11,6 +11,7 @@
     --border-color: rgba(186, 232, 232, 0.18);
     --accent-shadow: rgba(44, 105, 141, 0.35);
     --logo-color: #ffffff;
+    --logo-background: rgba(232, 232, 232, 0.35);
     --link-color: #bae8e8;
     --placeholder-bg: #272643;
 }
@@ -65,6 +66,26 @@ a:hover {
 img {
     max-width: 100%;
     height: auto;
+}
+
+.logo-backdrop {
+    position: relative;
+    display: inline-block;
+}
+
+.logo-backdrop::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 8px;
+    background-color: var(--logo-background);
+    filter: blur(4px);
+    pointer-events: none;
+}
+
+.logo-backdrop img {
+    position: relative;
+    display: block;
 }
 
 .card {
@@ -140,14 +161,14 @@ img {
     object-fit: cover;
 }
 
-#top-nav .brand span,
+#top-nav .brand > span:last-child,
 h1.display {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-style: oblique;
     color: var(--logo-color);
 }
 
-#top-nav .brand span {
+#top-nav .brand > span:last-child {
     font-size: 32px;
 }
 
@@ -509,6 +530,18 @@ figcaption {
 .image-row img {
     border-radius: 12px;
     width: 100%;
+}
+
+.image-row .ucsd-logo {
+    padding: 16px;
+}
+
+.image-row .logo-backdrop::before {
+    border-radius: 12px;
+}
+
+.ucsd-logo::before {
+    inset: 6px;
 }
 
 .past-years {

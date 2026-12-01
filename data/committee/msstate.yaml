@@ -1,0 +1,9 @@
+# One file per university on the committee. Every field is optional.
+# weight: lower numbers are listed first (files without one go last, by filename).
+# weight: 10
+# university_name: Missisipi State University
+# club_name: HPC²
+# club_link: 
+# club_email: 
+# club_description: >-
+

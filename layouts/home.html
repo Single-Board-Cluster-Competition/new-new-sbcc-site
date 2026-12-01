@@ -23,7 +23,7 @@
     <h2>Sponsors</h2>
     <div class="sponsors">
         {{ range . }}
-        <a href="{{ .url }}"><img src="{{ .logo | relURL }}" alt="{{ .name }}"></a>
+        <a href="{{ .url }}"><span class="logo-backdrop"><img src="{{ .logo | relURL }}" alt="{{ .name }}"></span></a>
         {{ end }}
     </div>
 </section>

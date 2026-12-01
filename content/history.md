@@ -41,21 +41,21 @@ The Supercomputer Club at Aalborg University emerged as the winners of SBCC23.
 In the HPL benchmark, they delivered a 20-fold increase in GFLOPS compared to the second-place finisher.
 
 <div class="image-row">
-    <img src="https://via.ritzau.dk/data/images/00455/5c98ebf3-db74-464e-8662-cf87266d55a5-w_960_h_960.png" alt="Aalborg University logo">
+    <span class="logo-backdrop"><img src="https://via.ritzau.dk/data/images/00455/5c98ebf3-db74-464e-8662-cf87266d55a5-w_960_h_960.png" alt="Aalborg University logo"></span>
     <img src="/assets/AAU-sbcc2023.webp" alt="The Aalborg University team at SBCC 2023">
 </div>
 
 ### Participating Universities
 
 <div class="image-row">
-    <img src="https://via.ritzau.dk/data/images/00455/5c98ebf3-db74-464e-8662-cf87266d55a5-w_960_h_960.png" alt="Aalborg University">
-    <img src="https://logos-world.net/wp-content/uploads/2022/12/UCSD-Symbol-500x281.png" alt="University of California San Diego">
-    <img src="https://pasadena.edu/strategic-communications-and-marketing/guides-and-reference/brand/visual-style-guide/images/pcclogo.png" alt="Pasadena City College">
+    <span class="logo-backdrop"><img src="https://via.ritzau.dk/data/images/00455/5c98ebf3-db74-464e-8662-cf87266d55a5-w_960_h_960.png" alt="Aalborg University"></span>
+    <span class="logo-backdrop ucsd-logo"><img src="/assets/ucsd-logo.png" alt="University of California San Diego"></span>
+    <span class="logo-backdrop"><img src="https://pasadena.edu/strategic-communications-and-marketing/guides-and-reference/brand/visual-style-guide/images/pcclogo.png" alt="Pasadena City College"></span>
 </div>
 
 ### Sponsors
 
 <div class="sponsors">
-    <a href="https://www.dell.com/en-us"><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Dell_Technologies_logo.svg" alt="Dell Technologies"></a>
-    <a href="https://www.vertiv.com/en-us/"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Vertiv_logo.svg" alt="Vertiv"></a>
+    <a href="https://www.dell.com/en-us"><span class="logo-backdrop"><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Dell_Technologies_logo.svg" alt="Dell Technologies"></span></a>
+    <a href="https://www.vertiv.com/en-us/"><span class="logo-backdrop"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Vertiv_logo.svg" alt="Vertiv"></span></a>
 </div>
