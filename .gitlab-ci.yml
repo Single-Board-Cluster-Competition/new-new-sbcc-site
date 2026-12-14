@@ -1,0 +1,19 @@
+stages:
+  - build
+
+variables:
+  DOCKER_HOST: "unix:///var/run/docker.sock"
+
+.build_template:
+  stage: build
+  image: docker:latest
+  before_script:
+    - docker info
+    - echo "$CI_REGISTRY_PASSWORD" | docker login "$CI_REGISTRY" -u "$CI_REGISTRY_USER" --password-stdin
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+build-pxe:
+  extends: .build_template
+  script:
+    - docker buildx build --push -t "$CI_REGISTRY_IMAGE/sbcc-website:latest" .
