@@ -1,9 +1,12 @@
 # One file per university on the committee. Every field is optional.
 # weight: lower numbers are listed first (files without one go last, by filename).
-# weight: 10
-# university_name: Missisipi State University
-# club_name: HPC²
-# club_link: 
+weight: 10
+university_name: Missisipi State University
+club_name: Mississippi State University SIG-HPC
+club_link: https://sig.hpc.msstate.edu/
 # club_email: 
-# club_description: >-
-
+club_description: >-
+  Mississippi State University is a Carnegie R1 institution located in Starkville, MS.
+  WIth over 35 years of experience in HPC, the Applied Research Collaboratory at MSU supports
+  the Mississippi State University SIG-HPC chapter, providing students with resources such as 
+  workshops, guides, travel opportunities, and access to a student-run cluster called Muscadine.
